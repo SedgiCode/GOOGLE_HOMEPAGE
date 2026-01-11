@@ -1,0 +1,83 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+.test {
+    color: blue;
+    background-color: rgb(220, 16, 16);
+    font-family: 'Roboto' sans-serif;
+    font-size: 48px;
+}
+
+button {
+    height: 30px;
+    width: 60px;
+    padding: 10px;
+    border: 2px solid red;
+    margin: 10px;
+}
+
+.centered-div {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* From Tutorial */
+
+
+body, 
+html {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    min-width: 400px;
+}
+    
+body, 
+input, 
+button {
+    font-size: 14px;
+    font-family: 'Roboto', Arial, sans-serif;
+    color: #202124;
+}
+body {
+    background: white;
+    display: flex;
+    flex-direction: column;
+}
+
+.top-section{
+display: flex;
+flex-direction: column;
+}
+
+.left-side{
+
+}
+
+.right-side{
+
+}
+
+.pp{
+    width: 1.5rem;
+    height: 1.5rem;
+    display: inline-block;
+}
+.dotty{
+    width: 1.5rem;
+    height: 2rem;
+    display: inline-block;
+}
+.search-icon{
+    width: 1.5rem;
+    height: 1.5rem;
+}
+.mic-icon{
+    width: 1.5rem;
+    height: 1.5rem;
+}
+.camera-icon{
+    width: 1.5rem;
+    height: 1.5rem;
+}
